@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 192" role="img" aria-labelledby="t">
+  <title id="t">From plant to port: make, test, certify, ship.</title>
+  <style>
+    .rise{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
+    @keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+    .pop{transform-box:fill-box;transform-origin:center;animation:pop .6s cubic-bezier(.3,1.4,.5,1) both}
+    @keyframes pop{from{opacity:0;transform:scale(.7)}to{opacity:1;transform:none}}
+    .ty{animation:type .5s steps(var(--n,30)) both}
+    @keyframes type{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+    .grow{transform-box:fill-box;transform-origin:left center;animation:grow 1s cubic-bezier(.5,0,.2,1) both}
+    @keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+    .draw{animation:draw 1.4s cubic-bezier(.5,0,.2,1) both}
+    @keyframes draw{from{stroke-dashoffset:var(--len)}to{stroke-dashoffset:0}}
+    .fade{animation:fade .8s ease-out both}
+    @keyframes fade{from{opacity:0}to{opacity:1}}
+    @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+
+    .pulse{animation:go 4s linear both}
+    @keyframes go{from{transform:translateX(0);opacity:1}90%{opacity:1}to{transform:translateX(1232px);opacity:0}}
+    .node{animation:lit .35s ease-out both}
+    @keyframes lit{from{stroke:#1d4a2a}to{stroke:#8fd694}}
+    @media (prefers-reduced-motion:reduce){.pulse{opacity:0}}
+  </style>
+<rect x="24" y="93" width="1232" height="6" rx="3" fill="#143a1e"/>
+<g class="rise" style="animation-delay:0.00s"><rect class="node" style="animation-delay:0.21s" x="24" y="36" width="250" height="120" rx="10" fill="#08150b" stroke="#8fd694" stroke-width="2"/><text x="44" y="62" font-family="'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#8fd694">make()</text><text x="44" y="90" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#ffffff">Make</text><text x="44" y="114" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#c9dccb">Paste-extruded tube,</text><text x="44" y="134" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#c9dccb">braided hose, in-house</text></g>
+<g class="rise" style="animation-delay:0.12s"><rect class="node" style="animation-delay:1.27s" x="351" y="36" width="250" height="120" rx="10" fill="#08150b" stroke="#8fd694" stroke-width="2"/><text x="371" y="62" font-family="'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#8fd694">test()</text><text x="371" y="90" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#ffffff">Test</text><text x="371" y="114" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#c9dccb">Every hose assembly</text><text x="371" y="134" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#c9dccb">100% pressure tested</text></g>
+<g class="rise" style="animation-delay:0.24s"><rect class="node" style="animation-delay:2.33s" x="678" y="36" width="250" height="120" rx="10" fill="#08150b" stroke="#8fd694" stroke-width="2"/><text x="698" y="62" font-family="'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#8fd694">certify()</text><text x="698" y="90" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#ffffff">Certify</text><text x="698" y="114" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#c9dccb">EN 10204 3.1 certificates</text><text x="698" y="134" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#c9dccb">available on request</text></g>
+<g class="rise" style="animation-delay:0.36s"><rect class="node" style="animation-delay:3.39s" x="1005" y="36" width="250" height="120" rx="10" fill="#08150b" stroke="#8fd694" stroke-width="2"/><text x="1025" y="62" font-family="'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#8fd694">ship()</text><text x="1025" y="90" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#ffffff">Ship</text><text x="1025" y="114" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#c9dccb">Dispatched from Vasai East,</text><text x="1025" y="134" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#c9dccb">exports via Nhava Sheva</text></g>
+<g class="pulse"><circle cx="24" cy="96" r="8" fill="#8fd694"/><circle cx="24" cy="96" r="14" fill="#8fd694" fill-opacity=".25"/></g>
+</svg>

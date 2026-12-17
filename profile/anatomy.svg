@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 340" role="img" aria-labelledby="t">
+  <title id="t">Hose cross-section: a stainless steel SS304 braid, rated up to 300 bar, around a corrugated PTFE liner rated -65 to 260 degrees C, around a bore up to 25 millimetres.</title>
+  <style>
+    .rise{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
+    @keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+    .pop{transform-box:fill-box;transform-origin:center;animation:pop .6s cubic-bezier(.3,1.4,.5,1) both}
+    @keyframes pop{from{opacity:0;transform:scale(.7)}to{opacity:1;transform:none}}
+    .ty{animation:type .5s steps(var(--n,30)) both}
+    @keyframes type{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+    .grow{transform-box:fill-box;transform-origin:left center;animation:grow 1s cubic-bezier(.5,0,.2,1) both}
+    @keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+    .draw{animation:draw 1.4s cubic-bezier(.5,0,.2,1) both}
+    @keyframes draw{from{stroke-dashoffset:var(--len)}to{stroke-dashoffset:0}}
+    .fade{animation:fade .8s ease-out both}
+    @keyframes fade{from{opacity:0}to{opacity:1}}
+    @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+
+    .lead{stroke-dasharray:var(--len);animation:draw .8s ease-out both}
+    .lab{animation:rise .7s cubic-bezier(.2,.7,.2,1) both}
+  </style>
+<defs><pattern id="g2" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#1d4a2a" stroke-width="1" stroke-opacity="0.35"/></pattern></defs>
+<rect width="1280" height="340" rx="12" fill="#08150b" stroke="#1d4a2a" stroke-width="1.5"/>
+<rect x="2" y="2" width="1276" height="336" rx="11" fill="url(#g2)"/>
+<text x="40" y="44" font-family="'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="14" fill="#85a08b">// cross-section, not to scale</text>
+<circle class="draw" style="--len:704;animation-delay:.2s" cx="250" cy="184" r="112" fill="none" stroke="#7f9186" stroke-width="16" stroke-dasharray="704" transform="rotate(-90 250 184)"/>
+<circle class="fade" style="animation-delay:1.3s" cx="250" cy="184" r="112" fill="none" stroke="#d5dfd8" stroke-width="16" stroke-dasharray="5 5"/>
+<circle class="draw" style="--len:515;animation-delay:.7s" cx="250" cy="184" r="82" fill="none" stroke="#f1f6f2" stroke-width="24" stroke-dasharray="515" transform="rotate(-90 250 184)"/>
+<circle class="fade" style="animation-delay:1.5s" cx="250" cy="184" r="87" fill="none" stroke="#b9c9bd" stroke-width="2" stroke-dasharray="10 6"/>
+<circle class="pop" style="animation-delay:1.2s" cx="250" cy="184" r="52" fill="#0a1a0e" stroke="#2e7d32" stroke-width="2"/>
+<g class="fade" style="animation-delay:2s"><line x1="202" y1="184" x2="298" y2="184" stroke="#8fd694" stroke-width="2"/><path d="M202 184l10 -5v10z M298 184l-10 -5v10z" fill="#8fd694"/><text x="250" y="174" font-family="'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#8fd694" text-anchor="middle">bore</text></g>
+<line class="lead" style="--len:205;animation-delay:2.10s" x1="335.7969776293255" y1="112.00778771510761" x2="540" y2="90" stroke="#85a08b" stroke-width="1.5"/><circle class="fade" style="animation-delay:2.10s" cx="335.7969776293255" cy="112.00778771510761" r="4" fill="#8fd694"/>
+<line class="lead" style="--len:208;animation-delay:2.30s" x1="332.0" y1="184" x2="540" y2="184" stroke="#85a08b" stroke-width="1.5"/><circle class="fade" style="animation-delay:2.30s" cx="332.0" cy="184" r="4" fill="#8fd694"/>
+<line class="lead" style="--len:255;animation-delay:2.50s" x1="289.83431104218687" y1="217.42495570370005" x2="540" y2="268" stroke="#85a08b" stroke-width="1.5"/><circle class="fade" style="animation-delay:2.50s" cx="289.83431104218687" cy="217.42495570370005" r="4" fill="#8fd694"/>
+<g class="lab" style="animation-delay:2.30s"><text x="560" y="96" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#ffffff">SS304 braid</text><text x="560" y="122" font-family="'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="15" fill="#c9dccb">rated up to 300 bar</text></g>
+<g class="lab" style="animation-delay:2.50s"><text x="560" y="190" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#ffffff">Corrugated PTFE</text><text x="560" y="216" font-family="'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="15" fill="#c9dccb">-65 to +260 °C</text></g>
+<g class="lab" style="animation-delay:2.70s"><text x="560" y="274" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#ffffff">Bore</text><text x="560" y="300" font-family="'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="15" fill="#c9dccb">up to 25 mm (1&quot;)</text></g>
+<g class="fade" style="animation-delay:3s" font-family="'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="14" fill="#85a08b"><text x="900" y="100">hose.build()</text><text x="900" y="126" fill="#c9dccb">form      corrugated</text><text x="900" y="150" fill="#c9dccb">reinforce SS304 braid</text><text x="900" y="174" fill="#c9dccb">assemble  in-house</text><text x="900" y="198" fill="#c9dccb">test      100% pressure</text></g>
+</svg>
