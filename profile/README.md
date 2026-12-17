@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="banner.svg" alt="Advanced Fluro, PTFE tube and hose manufacturer in Vasai East, Mumbai, est. 2011. A code-style spec sheet lists paste extrusion, tube temperature -200 to 260 degrees C, hose up to 300 bar, ISO 9001:2015 and 100% pressure tested." width="100%">
+<img src="banner-animated.svg" alt="Advanced Fluro, PTFE tube and hose manufacturer in Vasai East, Mumbai, est. 2011. A code-style spec sheet lists paste extrusion, tube temperature -200 to 260 degrees C, hose up to 300 bar, ISO 9001:2015 and 100% pressure tested." width="100%">
 
 <br>
 
