@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 300" role="img" aria-labelledby="t d">
+  <title id="t">Advanced Fluro</title>
+  <desc id="d">PTFE tube and hose manufacturer, Vasai East, Mumbai</desc>
+  <rect width="1280" height="300" fill="#10301a"/>
+  <g>
+    <circle cx="1060" cy="150" r="230" fill="none" stroke="#2e7d32" stroke-width="2" stroke-opacity="0.6"/>
+    <circle cx="1060" cy="150" r="190" fill="none" stroke="#2e7d32" stroke-width="2" stroke-opacity="0.6"/>
+    <circle cx="1060" cy="150" r="150" fill="none" stroke="#2e7d32" stroke-width="2" stroke-opacity="0.6"/>
+    <circle cx="1060" cy="150" r="110" fill="none" stroke="#2e7d32" stroke-width="2" stroke-opacity="0.6"/>
+  </g>
+  <circle cx="1060" cy="150" r="74" fill="#f4f7f4"/>
+  <circle cx="1060" cy="150" r="44" fill="#10301a"/>
+  <g font-family="'Helvetica Neue', Helvetica, Arial, sans-serif">
+    <text x="72" y="104" font-size="20" letter-spacing="3" fill="#8fd694">PTFE TUBE &amp; HOSE</text>
+    <text x="72" y="178" font-size="68" font-weight="700" fill="#ffffff">Advanced Fluro</text>
+    <text x="72" y="228" font-size="24" fill="#c9dccb">Paste-extruded in Vasai East, Mumbai. Since 2011.</text>
+  </g>
+</svg>
