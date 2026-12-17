@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 190" role="img" aria-labelledby="t">
+  <title id="t">From plant to port: make, test, certify, ship.</title>
+  <style>
+    .pulse{animation:go 4s linear both}
+    @keyframes go{from{transform:translateX(0);opacity:1}90%{opacity:1}to{transform:translateX(1232px);opacity:0}}
+    .node{animation:lit .35s ease-out both}
+    @keyframes lit{from{stroke:#1d4a2a}to{stroke:#8fd694}}
+    .rise{animation:rise .8s cubic-bezier(.2,.7,.2,1) both}
+    @keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+    @media (prefers-reduced-motion:reduce){*{animation:none!important}.pulse{opacity:0}}
+  </style>
+  <rect x="24" y="92" width="1232" height="6" rx="3" fill="#143a1e"/>
+  <g class="rise" style="animation-delay:0.00s">
+    <rect class="node" style="animation-delay:0.21s" x="24" y="42" width="250" height="106" rx="10" fill="#0d1f12" stroke="#8fd694" stroke-width="2"/>
+    <text x="44" y="78" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#ffffff">Make</text>
+    <text x="44" y="104" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#c9dccb">Paste-extruded tube,</text>
+    <text x="44" y="126" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#c9dccb">braided hose, in-house</text>
+  </g>
+  <g class="rise" style="animation-delay:0.12s">
+    <rect class="node" style="animation-delay:1.27s" x="351" y="42" width="250" height="106" rx="10" fill="#0d1f12" stroke="#8fd694" stroke-width="2"/>
+    <text x="371" y="78" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#ffffff">Test</text>
+    <text x="371" y="104" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#c9dccb">Every hose assembly</text>
+    <text x="371" y="126" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#c9dccb">100% pressure tested</text>
+  </g>
+  <g class="rise" style="animation-delay:0.24s">
+    <rect class="node" style="animation-delay:2.33s" x="678" y="42" width="250" height="106" rx="10" fill="#0d1f12" stroke="#8fd694" stroke-width="2"/>
+    <text x="698" y="78" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#ffffff">Certify</text>
+    <text x="698" y="104" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#c9dccb">EN 10204 3.1 certificates</text>
+    <text x="698" y="126" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#c9dccb">available on request</text>
+  </g>
+  <g class="rise" style="animation-delay:0.36s">
+    <rect class="node" style="animation-delay:3.39s" x="1005" y="42" width="250" height="106" rx="10" fill="#0d1f12" stroke="#8fd694" stroke-width="2"/>
+    <text x="1025" y="78" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#ffffff">Ship</text>
+    <text x="1025" y="104" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#c9dccb">Dispatched from Vasai East,</text>
+    <text x="1025" y="126" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#c9dccb">exports via Nhava Sheva</text>
+  </g>
+  <g class="pulse"><circle cx="24" cy="95" r="8" fill="#8fd694"/><circle cx="24" cy="95" r="14" fill="#8fd694" fill-opacity="0.25"/></g>
+</svg>

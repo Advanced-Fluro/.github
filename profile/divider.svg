@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 28" role="presentation" aria-hidden="true">
+  <style>
+    .fill{transform-origin:0 14px;animation:flow 2.6s cubic-bezier(.5,0,.2,1) both}
+    @keyframes flow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+    @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+  </style>
+  <defs>
+    <linearGradient id="l" x1="0" x2="1">
+      <stop offset="0" stop-color="#2e7d32"/>
+      <stop offset="1" stop-color="#8fd694"/>
+    </linearGradient>
+    <clipPath id="p"><rect x="20" y="9" width="1240" height="10" rx="5"/></clipPath>
+  </defs>
+  <rect x="20" y="9" width="1240" height="10" rx="5" fill="#0d1f12" stroke="#2e7d32" stroke-width="1.5"/>
+  <g clip-path="url(#p)"><rect class="fill" x="20" y="9" width="1240" height="10" fill="url(#l)"/></g>
+  <rect x="4" y="5" width="16" height="18" rx="3" fill="#143a1e" stroke="#2e7d32" stroke-width="1.5"/>
+  <rect x="1260" y="5" width="16" height="18" rx="3" fill="#143a1e" stroke="#2e7d32" stroke-width="1.5"/>
+</svg>
