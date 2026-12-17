@@ -1,18 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 300" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 340" role="img" aria-labelledby="t d">
   <title id="t">Advanced Fluro</title>
-  <desc id="d">PTFE tube and hose manufacturer, Vasai East, Mumbai</desc>
-  <rect width="1280" height="300" fill="#10301a"/>
-  <g>
-    <circle cx="1060" cy="150" r="230" fill="none" stroke="#2e7d32" stroke-width="2" stroke-opacity="0.6"/>
-    <circle cx="1060" cy="150" r="190" fill="none" stroke="#2e7d32" stroke-width="2" stroke-opacity="0.6"/>
-    <circle cx="1060" cy="150" r="150" fill="none" stroke="#2e7d32" stroke-width="2" stroke-opacity="0.6"/>
-    <circle cx="1060" cy="150" r="110" fill="none" stroke="#2e7d32" stroke-width="2" stroke-opacity="0.6"/>
-  </g>
-  <circle cx="1060" cy="150" r="74" fill="#f4f7f4"/>
-  <circle cx="1060" cy="150" r="44" fill="#10301a"/>
+  <desc id="d">PTFE tube and hose manufacturer in Vasai East, Mumbai, shown as a code-style spec sheet: paste extrusion, ISO 9001:2015, 100% pressure tested.</desc>
+  <defs>
+    <pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#1d4a2a" stroke-width="1" stroke-opacity="0.45"/>
+    </pattern>
+  </defs>
+  <rect width="1280" height="340" fill="#0d1f12"/>
+  <rect width="1280" height="340" fill="url(#g)"/>
   <g font-family="'Helvetica Neue', Helvetica, Arial, sans-serif">
-    <text x="72" y="104" font-size="20" letter-spacing="3" fill="#8fd694">PTFE TUBE &amp; HOSE</text>
-    <text x="72" y="178" font-size="68" font-weight="700" fill="#ffffff">Advanced Fluro</text>
-    <text x="72" y="228" font-size="24" fill="#c9dccb">Paste-extruded in Vasai East, Mumbai. Since 2011.</text>
+    <text x="72" y="118" font-size="18" letter-spacing="3" fill="#8fd694">PTFE TUBE &amp; HOSE  /  VASAI EAST, MUMBAI</text>
+    <text x="72" y="196" font-size="68" font-weight="700" fill="#ffffff">Advanced Fluro</text>
+    <text x="72" y="244" font-size="24" fill="#c9dccb">Engineered fluid transfer. Est. 2011.</text>
+  </g>
+  <rect x="640" y="36" width="568" height="268" rx="10" fill="#08150b" stroke="#2e7d32" stroke-width="1.5"/>
+  <path d="M650 36h548a10 10 0 0 1 10 10v26H640V46a10 10 0 0 1 10-10z" fill="#143a1e"/>
+  <circle cx="664" cy="54" r="5" fill="#85a08b"/>
+  <circle cx="684" cy="54" r="5" fill="#85a08b"/>
+  <circle cx="704" cy="54" r="5" fill="#85a08b"/>
+  <text x="924" y="59" font-family="'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#c9dccb" text-anchor="middle">advanced-fluro.spec</text>
+  <g font-family="'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="16" xml:space="preserve" style="white-space:pre">
+    <text x="664" y="104" fill="#85a08b">// made in-house, tested before dispatch</text>
+    <text x="664" y="134"><tspan fill="#c9a0ff">const</tspan><tspan fill="#ffffff"> afpl </tspan><tspan fill="#9fb4a3">= {</tspan></text>
+    <text x="688" y="160"><tspan fill="#8fd694">process</tspan><tspan fill="#9fb4a3">:   </tspan><tspan fill="#f2c879">"paste extrusion"</tspan><tspan fill="#9fb4a3">,</tspan></text>
+    <text x="688" y="186"><tspan fill="#8fd694">tubeTempC</tspan><tspan fill="#9fb4a3">: [</tspan><tspan fill="#7cc4ff">-200</tspan><tspan fill="#9fb4a3">, </tspan><tspan fill="#7cc4ff">260</tspan><tspan fill="#9fb4a3">],</tspan></text>
+    <text x="688" y="212"><tspan fill="#8fd694">hoseMaxBar</tspan><tspan fill="#9fb4a3">: </tspan><tspan fill="#7cc4ff">300</tspan><tspan fill="#9fb4a3">,</tspan></text>
+    <text x="688" y="238"><tspan fill="#8fd694">quality</tspan><tspan fill="#9fb4a3">:    </tspan><tspan fill="#f2c879">"ISO 9001:2015"</tspan><tspan fill="#9fb4a3">,</tspan></text>
+    <text x="688" y="264"><tspan fill="#8fd694">tested</tspan><tspan fill="#9fb4a3">:     </tspan><tspan fill="#f2c879">"100% pressure"</tspan><tspan fill="#9fb4a3">,</tspan></text>
+    <text x="664" y="290" fill="#9fb4a3">};</text>
   </g>
 </svg>
